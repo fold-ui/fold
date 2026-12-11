@@ -65,7 +65,7 @@
             },
             "border": {
                 " ": { "value": "{color.base.850}" },
-                "strong": { "value": "{color.base.750}" }
+                "strong": { "value": "{color.base.800}" }
             }
         }
     }
