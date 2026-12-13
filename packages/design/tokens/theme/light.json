@@ -64,8 +64,8 @@
                 "inverse": { "value": "{color.base.850}" }
             },
             "border": {
-                " ": { "value": "{color.base.150}" },
-                "strong": { "value": "{color.base.250}" }
+                " ": { "value": "{color.base.100}" },
+                "strong": { "value": "{color.base.200}" }
             }
         }
     }
