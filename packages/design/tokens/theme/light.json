@@ -6,7 +6,7 @@
             "overlay": { "value": "oklch(30% 0.0175 300 / 0.5)" },
             "background": { "value": "{color.base.50}" },
             "accent": {
-                " ": { "value": "{color.accent.700}" },
+                " ": { "value": "{color.accent.750}" },
                 "subtle": { "value": "{color.accent.750}" },
                 "text": { "value": "{color.accent.150}" },
                 "weak": { "value": "{color.accent.100}" }
